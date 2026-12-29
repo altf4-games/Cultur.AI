@@ -71,7 +71,7 @@ async function generateImage(description) {
     "https://api-inference.huggingface.co/models/ZB-Tech/Text-to-Image",
     {
       headers: {
-        Authorization: "Bearer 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",
+        Authorization: `Bearer ${process.env.HF_API_TOKEN}`,
         "Content-Type": "application/json",
       },
       method: "POST",

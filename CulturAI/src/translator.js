@@ -3,7 +3,7 @@ const translateText = async (text, targetLanguage) => {
         method: 'POST',
         headers: {
             'content-type': 'application/json',
-            'X-RapidAPI-Key': '48b0909c96mshee84fde120bc08bp1bfd2fjsndbe9e61ae400',  // Replace with your actual Rapid API key
+            'X-RapidAPI-Key': import.meta.env.VITE_RAPIDAPI_KEY,
             'X-RapidAPI-Host': 'claude-ai-claude-ai.p.rapidapi.com'
         },
         body: JSON.stringify({
